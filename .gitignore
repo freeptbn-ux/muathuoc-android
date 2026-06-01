@@ -1,0 +1,40 @@
+# Built-in Gradle/Android Studio ignores
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android Studio / IntelliJ IDE
+*.iml
+.idea/
+*.ipr
+*.iws
+.navigation/
+
+# Gradle signing keys / keystores
+*.jks
+*.keystore
+*.pk8
+*.pem
+*.der
+secure.properties
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python virtual environment and cache files
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+test_output.xlsx
+
+# Test files and local plan scripts
+plans/temp/
